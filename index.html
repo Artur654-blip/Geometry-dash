@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Geometry Dash</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #1f1c2c, #928dab);
+      color: white;
+    }
+
+    header {
+      background-color: #ff9900;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: center;
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background-color: #444;
+    }
+
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .level-card {
+      background-color: rgba(0, 0, 0, 0.3);
+      border-radius: 10px;
+      margin-bottom: 20px;
+      padding: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+
+    .level-card h2 {
+      margin-top: 0;
+      color: #ffd700;
+    }
+
+    .level-card img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #ff9900;
+      color: black;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #e68a00;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #111;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Geometry Dash</h1>
+    <p>Найкраща ритм-гра з викликами та музикою!</p>
+  </header>
+
+  <nav>
+    <a href="#">Головна</a>
+    <a href="#">Рівні</a>
+    <a href="#">Контакти</a>
+  </nav>
+
+  <main>
+    <section class="level-card">
+      <h2>🎵 Stereo Madness</h2>
+      <img src="https://images.steamusercontent.com/ugc/2452853562148501643/0D7860D2A3B71C6581AE0C2740B5480C14D5C47A/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" alt="Stereo Madness">
+      <p>Перший рівень гри — чудове місце, щоб почати пригоди.</p>
+      <button onclick="startLevel('Stereo Madness')">Грати</button>
+    </section>
+
+    <section class="level-card">
+      <h2>🔥 Deadlocked</h2>
+      <img src="https://s2.dmcdn.net/v/BYwXJ1L_W3RPv1UbP/x720" alt="Deadlocked">
+      <p>Один з найскладніших офіційних рівнів. Тільки для справжніх профі!</p>
+      <button onclick="startLevel('Deadlocked')">Грати</button>
+    </section>
+
+    <section class="level-card">
+      <h2>⚡ Electroman Adventures</h2>
+      <img src="https://i.ytimg.com/vi/CA3s8WUrUWM/maxresdefault.jpg" alt="Electroman Adventures">
+      <p>Швидкий темп, динамічна музика і веселі перешкоди!</p>
+      <button onclick="startLevel('Electroman Adventures')">Грати</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 GeometryDashFan. Усі права захищено.</p>
+  </footer>
+
+  <script>
+    function startLevel(levelName) {
+      alert("Запуск рівня: " + levelName + " 🎮");
+    }
+  </script>
+
+</body>
+</html>
